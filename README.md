@@ -1,0 +1,50 @@
+# 📘 Machine Learning Operations (MLOps)
+
+<p align="center">
+  <a href="https://github.com/tuchsanaikm/MLOps">
+    <img src="images/qr_github_repo.png" alt="QR code ไปยัง github.com/tuchsanaikm/MLOps" width="220">
+  </a>
+  <br>
+  📱 สแกนเพื่อเปิดหน้ารายวิชา · <a href="https://github.com/tuchsanaikm/MLOps">github.com/tuchsanaikm/MLOps</a>
+</p>
+
+## 📝 Course Description
+
+กระบวนการทำเอ็มแอลอีอพ กระบวนการสร้างแบบจำลอง เช่น การนำเข้าข้อมูล การสอนแบบจำลอง การเตรียมแบบจำลองเพื่อสำหรับนำไปใช้งาน กระบวนการสำหรับการนำแบบจำลองไปใช้งาน เช่น การทดสอบโปรแกรม กระบวนการตรวจสอบแบบจำลอง เช่น การตรวจสอบแบบจำลอง การวิเคราะห์ประสิทธิภาพของแบบจำลอง การกำกับควบคุมการใช้แบบจำลอง MLOps Lifecycle, Build Pipeline: Data Ingestion, Model Training, Model Testing, Model Packaging and Registering, Deploy Pipeline: Application Testing, Monitoring Pipeline: Monitoring, Analysis, Governance.
+
+---
+
+## 🎯 Course Learning Outcomes (CLOs)
+
+| CLO | รายละเอียด |
+|-----|------------|
+| **CLO1** | อธิบายแนวคิด MLOps Lifecycle และกระบวนการทำงานของ ML Pipeline ได้ |
+| **CLO2** | ใช้ระบบควบคุมเวอร์ชัน (Git และ DVC) ในการจัดการโค้ดและข้อมูลของ ML Projects ได้ |
+| **CLO3** | ออกแบบและสร้าง Build Pipeline สำหรับนำเข้าข้อมูล สอนแบบจำลอง และทดสอบแบบจำลองได้ |
+| **CLO4** | บันทึกและจัดการ Experiment รวมถึงลงทะเบียนแบบจำลองด้วย MLflow ได้ |
+| **CLO5** | สร้าง Container ด้วย Docker และพัฒนา REST API สำหรับ Deploy แบบจำลองได้ |
+| **CLO6** | ตรวจสอบและวิเคราะห์ประสิทธิภาพของแบบจำลองที่ Deploy แล้วได้ |
+| **CLO7** | ตรวจจับ Data Drift และ Model Drift เพื่อกำกับควบคุมการใช้แบบจำลองได้ |
+
+---
+
+## 📅 Course Content
+
+| สัปดาห์ | เรื่อง | เอกสาร | สไลด์ |
+|---|---|---|---|
+| 01 | **ทฤษฎี:** บทนำ ภาพรวมของ MLOps และการเปลี่ยนผ่านสู่ยุค LLM และ AI Agent | [README](week01/00_theory/README.md) | [Week01.html](week01/00_theory/Week01.html) |
+| 01 | **ปฏิบัติ:** คู่มือเตรียมสภาพแวดล้อมทดลองด้วย Docker และ VS Code (`devtools`) | [README](week01/01_Docker_VSCode_Setup/README.md) · [Devtool Container](week01/01_Docker_VSCode_Setup/00_Devtool_Container/readme.md) | [HTML](week01/01_Docker_VSCode_Setup/Docker_VSCode_Devtools_Slides.html) · [PDF](week01/01_Docker_VSCode_Setup/Docker_VSCode_Devtools_Slides.pdf) |
+
+🚧 สัปดาห์ถัดไปอยู่ระหว่างจัดทำ
+
+---
+
+## 🚀 Mini Project
+
+โปรเจกต์ **End-to-End AI Application** ตั้งแต่การกำหนดโจทย์ พัฒนาโมเดล ไปจนถึงการ Deploy และ Monitoring
+
+- 📄 รายละเอียด ข้อกำหนด (DSBA / AIT), เกณฑ์การประเมิน และ Deliverables: [01_MiniProject/readme.md](01_MiniProject/readme.md)
+
+---
+
+> 📦 เนื้อหาของปีที่แล้ว (2568) เก็บไว้ที่ [00_Archive_2568](00_Archive_2568/)
